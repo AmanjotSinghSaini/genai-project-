@@ -1,0 +1,10 @@
+transformers
+torch
+langchain
+langchain-groq
+langchain-community
+python-dotenv
+requests
+streamlit
+gtts
+pillow
